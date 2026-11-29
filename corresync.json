@@ -1,21 +1,21 @@
 {
-    "version": "0.10.1",
+    "version": "0.10.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.1/corresync_0.10.1_windows_amd64.zip",
+            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.2/corresync_0.10.2_windows_amd64.zip",
             "bin": [
                 "corr.exe",
                 "corresync.exe"
             ],
-            "hash": "860686b7073a63e60baa14176687cfd478a568c2cff12d8de5e85b82d1797dd9"
+            "hash": "d5cb331bc633c385dc41676a39d6a597f831e51f54df7a2081985ecf67821c9e"
         },
         "arm64": {
-            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.1/corresync_0.10.1_windows_arm64.zip",
+            "url": "https://github.com/nkiyohara/corresync/releases/download/v0.10.2/corresync_0.10.2_windows_arm64.zip",
             "bin": [
                 "corr.exe",
                 "corresync.exe"
             ],
-            "hash": "a43b04a953695e9d16e04ef20561c198966c6a4d7f622cc770ebec33db888cdc"
+            "hash": "e3f31d9ec5491037f5d536e265947710c970a45dc7ab20b4f3d575d7d45a00ae"
         }
     },
     "homepage": "https://github.com/nkiyohara/corresync",
